@@ -1,1 +1,1 @@
-# git-clone-practice
+# Git Conflict Practice Branch
